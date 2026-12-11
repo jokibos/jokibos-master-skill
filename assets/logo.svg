@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="JokiBos Master Skill">
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="#1E293B"/>
+  <rect x="18" y="18" width="92" height="92" rx="18" fill="none" stroke="#38BDF8" stroke-width="3"/>
+  <path d="M64 34 L94 48 L64 62 L34 48 Z" fill="#F8FAFC"/>
+  <path d="M44 55 V73 C44 80 53 85 64 85 C75 85 84 80 84 73 V55 L64 64 Z" fill="#38BDF8"/>
+  <path d="M90 50 V72" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="90" cy="75" r="4" fill="#F59E0B"/>
+  <path d="M42 94 H86" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+</svg>

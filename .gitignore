@@ -1,0 +1,30 @@
+# Python bytecode & cache (mengandung path lokal mesin — jangan pernah di-commit!)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Berkas rahasia & profil pribadi pengguna
+.env
+.env.*
+*.key
+*.pem
+.academic-writing-profile.json
+academic-writing-profile.json
+
+# Hasil build paket & dokumen output uji coba
+dist/
+build/
+AcademicOutput/
+*.docx
+*.pdf
+*_preview/
+
+# File sampah OS & editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

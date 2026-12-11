@@ -1,0 +1,6 @@
+# Dependensi Python untuk JokiBos Master Skill (academic-writing)
+# Catatan: scripts/openalex.py, periksa.py, dan metrik.py berjalan tanpa dependensi eksternal.
+python-docx>=1.1.0
+pypdfium2>=4.25.0
+Pillow>=10.0.0
+pywin32>=306; sys_platform == "win32"

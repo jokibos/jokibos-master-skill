@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "jokibos-master-skill",
+  "displayName": "JokiBos Master Skill",
+  "version": "1.0.0",
+  "description": "All-in-one academic writing assistant (Indonesian & English): verified citations (OpenAlex/Crossref/Mendeley), natural anti-AI EYD V drafting, deterministic quality audit, and Word (.docx) + PDF export with Indonesian campus presets.",
+  "author": {
+    "name": "jokibos",
+    "url": "https://github.com/jokibos"
+  },
+  "repository": "https://github.com/jokibos/jokibos-master-skill",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Bantu susun makalah kuliah lengkap sampai file Word (.docx) dan PDF",
+    "Humanize dan poles naskah tugasku agar bebas pola AI dan sesuai EYD V",
+    "Audit sitasi, daftar pustaka, dan lakukan simulasi reviewer dosen pada drafku"
+  ]
+}

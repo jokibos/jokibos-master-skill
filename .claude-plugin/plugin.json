@@ -1,0 +1,23 @@
+{
+  "name": "jokibos-master-skill",
+  "version": "1.0.0",
+  "description": "All-in-one academic writing assistant for Indonesian & English assignments, theses, journal papers, legal analysis, anti-AI EYD V humanization, verified OpenAlex/Crossref citations, and Word (.docx) + PDF export.",
+  "author": {
+    "name": "jokibos",
+    "url": "https://github.com/jokibos"
+  },
+  "repository": "https://github.com/jokibos/jokibos-master-skill",
+  "license": "MIT",
+  "keywords": [
+    "academic-writing",
+    "eyd-v",
+    "citations",
+    "openalex",
+    "docx",
+    "indonesia",
+    "jokibos"
+  ],
+  "skills": [
+    "./skills/academic-writing"
+  ]
+}
